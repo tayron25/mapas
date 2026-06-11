@@ -1,0 +1,12 @@
+jupyter
+ipykernel
+numpy
+pandas
+matplotlib
+rasterio
+geopandas
+shapely
+folium
+branca
+pysheds
+reportlab

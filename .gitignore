@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+*.pyc
+
+# Large or regenerable geospatial outputs
+outputs/
+data/processed/
+
+# Keep raw data local unless you intentionally decide to version it.
+data/raw/

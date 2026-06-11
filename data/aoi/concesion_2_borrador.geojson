@@ -1,0 +1,56 @@
+{
+  "type": "FeatureCollection",
+  "name": "concesion_2_borrador",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::32720"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id_concesion": 2,
+        "nombre": "Concesion_2_borrador",
+        "estado_revision": "borrador_desde_imagen",
+        "fuente": "c:/Users/Tayron/Downloads/coordenadas2.jpeg",
+        "nota": "Coordenadas transcritas desde imagen. Revisar especialmente vertices 19 a 26 antes de analisis final."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [372500, 8572000],
+            [374500, 8572000],
+            [374500, 8571500],
+            [377500, 8571500],
+            [377500, 8572000],
+            [379000, 8572000],
+            [379000, 8571000],
+            [381500, 8571000],
+            [381500, 8568500],
+            [381000, 8568500],
+            [381000, 8568000],
+            [380000, 8568000],
+            [380000, 8567000],
+            [377500, 8567000],
+            [377500, 8567500],
+            [376500, 8567500],
+            [376500, 8568500],
+            [375500, 8568500],
+            [375500, 8569000],
+            [375000, 8569000],
+            [375000, 8569500],
+            [374500, 8569500],
+            [374500, 8570500],
+            [373500, 8570500],
+            [373500, 8571000],
+            [372500, 8571000],
+            [372500, 8572000]
+          ]
+        ]
+      }
+    }
+  ]
+}

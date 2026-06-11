@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "concesion_3_borrador",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::32720" } },
+"features": [
+{ "type": "Feature", "properties": { "id_concesion": 3, "nombre": "Concesion_3_borrador", "estado_revision": "borrador_revisado_manual", "fuente": "c:/Users/Tayron/Downloads/coordenadas3.jpeg", "nota": "Vertices regenerados desde data/aoi/concesion_3_vertices_borrador.py despues de correccion manual." }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 381000.0, 8577000.0 ], [ 381500.0, 8577000.0 ], [ 381500.0, 8573000.0 ], [ 384500.0, 8573000.0 ], [ 384500.0, 8572000.0 ], [ 383500.0, 8572000.0 ], [ 383500.0, 8571000.0 ], [ 379000.0, 8571000.0 ], [ 379000.0, 8573000.0 ], [ 378500.0, 8573000.0 ], [ 378500.0, 8575500.0 ], [ 379000.0, 8575500.0 ], [ 379000.0, 8576000.0 ], [ 379500.0, 8576000.0 ], [ 379500.0, 8576500.0 ], [ 381000.0, 8576500.0 ], [ 381000.0, 8577000.0 ] ] ] } }
+]
+}
